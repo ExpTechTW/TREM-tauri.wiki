@@ -8,33 +8,38 @@ Configuration File is located at
 
 ## Schema
 
-```ts
-interface DefaultConfigSchema {
-  api: {
-    key: string;
-    cache: boolean;
-    cacheExpire: number;
-    replayMode: number;
-  };
-  behavior: {
-    showWindowWhenEew: boolean;
-    flashWindowWhenEew: boolean;
-    alwaysOnTopWhenEew: boolean;
-    alwaysOnTop: boolean;
-    streamMode: boolean;
-    openExternal: boolean;
-  };
-  location: {
-    lng: number;
-    lat: number;
-  };
-  audio: {
-    enabled: boolean;
-    theme: string;
-    alwaysPlayWhenCancel: boolean;
-    alwaysPlayWhenIntensity: boolean;
-    alwaysPlayWhenPga: boolean;
-    alwaysPlayWhenUpdate: boolean;
-  };
+```json
+{
+  "api": {
+     "key": "",
+     "cache": false,
+     "cacheExpire": 60,
+     "replayMode": 1
+  },
+  "audio": {
+     "enabled": true,
+     "theme": "trem_default",
+     "alwaysPlayWhenCancel": false,
+     "alwaysPlayWhenIntensity": true,
+     "alwaysPlayWhenPga": true,
+     "alwaysPlayWhenUpdate": true
+  },
+  "behavior": {
+     "focusWindowWhenEew": true,
+     "flashWindowWhenEew": true,
+     "alwaysOnTopWhenEew": false,
+     "alwaysOnTop": false,
+     "streamMode": false,
+     "openExternal": false
+  },
+  "location": {
+     "area": "",
+     "station": ""
+  },
+  "system": {
+    "startWithSystem": false,
+    "quiet": false,
+    "closeToTray": true
+  }
 }
 ```
