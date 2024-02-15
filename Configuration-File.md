@@ -2,9 +2,9 @@
 
 Configuration File is located at
 
-- **Windows:** `%AppData%/tauri.trem.tw.com.exptech/settings.json`
-- **Linux:** `$XDG_CONFIG_HOME/tauri.trem.tw.com.exptech/settings.json` or `$HOME/.config/tauri.trem.tw.com.exptech/settings.json`
-- **macOS:** `$HOME/Library/Application Support/tauri.trem.tw.com.exptech/settings.json`
+- **Windows:** `%AppData%/tauri.trem.tw.com.exptech/config.json`
+- **Linux:** `$XDG_CONFIG_HOME/tauri.trem.tw.com.exptech/config.json` or `$HOME/.config/tauri.trem.tw.com.exptech/config.json`
+- **macOS:** `$HOME/Library/Application Support/tauri.trem.tw.com.exptech/config.json`
 
 ## Schema
 
