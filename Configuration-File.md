@@ -51,7 +51,7 @@ Configuration File is located at
 | Key                   | Description                                                    | Default |
 | --------------------- | -------------------------------------------------------------- | ------- |
 | `api.key`             | The API key to use to interact with TREM services              | `""`    |
-| `api.reportTableSize` | The API key to use to interact with TREM services              | `50`    |
+| `api.reportTableSize` | The amount of earthquake reports to load into memory           | `50`    |
 | `api.cacheExpire`     | How long should local cache live (In days)                    | `60`    |
 | `api.replayMode`      | How replay should be initiated with (`1` = file, `2` = fetch) | `1`     |
 
