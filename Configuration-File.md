@@ -1,12 +1,12 @@
-## Location
+## 路徑位置
 
-Configuration File is located at
+設定檔位於
 
 - **Windows:** `%AppData%/tauri.trem.tw.com.exptech/config.json`
 - **Linux:** `$XDG_CONFIG_HOME/tauri.trem.tw.com.exptech/config.json` or `$HOME/.config/tauri.trem.tw.com.exptech/config.json`
 - **macOS:** `$HOME/Library/Application Support/tauri.trem.tw.com.exptech/config.json`
 
-## Default Value
+## 初始值
 
 ```json
 {
@@ -44,36 +44,41 @@ Configuration File is located at
 }
 ```
 
-## Schema
+## 結構
 
 ### api
 
-| Key                   | Description                                                    | Default |
-| --------------------- | -------------------------------------------------------------- | ------- |
-| `api.key`             | The API key to use to interact with TREM services              | `""`    |
-| `api.reportTableSize` | The amount of earthquake reports to load into memory           | `50`    |
-| `api.cacheExpire`     | How long should local cache live (In days)                    | `60`    |
-| `api.replayMode`      | How replay should be initiated with (`1` = file, `2` = fetch) | `1`     |
+本節解釋 `api` 下的設定
+
+| Key                   | 描述                                  | 初始值 |
+| --------------------- | -------------------------------------- | ------ |
+| `api.key`             | 用於和 TREM 服務互動的 API 金鑰      | `""`   |
+| `api.reportTableSize` | 要載入到記憶體中的地震報告數量     | `50`   |
+| `api.cacheExpire`     | 本地快取存活時間長度（以天為單位） | `60`   |
+| `api.replayMode`      | 重播路由  (`1` = file, `2` = fetch)   | `1`    |
 
 ### audio
 
-| Key                             | Description                                                            | Default          |
-| ------------------------------- | ---------------------------------------------------------------------- | ---------------- |
-| `audio.enabled`                 | Enable sound effect                                                    | `true`           |
-| `audio.theme`                   | Theme of the sound effects (Possible values: `trem_default`, `jquake`) | `"trem_default"` |
-| `audio.alwaysPlayWhenCancel`    | Should cancel sound be played when an EEW cancellation is issued?      | `false`          |
-| `audio.alwaysPlayWhenIntensity` | Should intensity sound be played when any of the stations triggered?   | `true`           |
-| `audio.alwaysPlayWhenPga`       | Should PGA sound be played when pga reaches each legend?               | `true`           |
-| `audio.alwaysPlayWhenUpdate`    | Should update sound be played when an EEW update is issued?            | `true`           |
+本節解釋 `audio` 下的設定
+
+| Key                             | 描述                                           | Default          |
+| ------------------------------- | ---------------------------------------------  | ---------------- |
+| `audio.enabled`                 | 是否播放音效                                   | `true`           |
+| `audio.theme`                   | 音效主題（可用的值：`trem_default`、`jquake`） | `"trem_default"` |
+| `audio.alwaysPlayWhenCancel`    | 接收 EEW 取消報時是否應該播放取消音效？        | `false`          |
+| `audio.alwaysPlayWhenIntensity` | 當測站觸發時是否應該播放相對應的強度音效？     | `true`           |
+| `audio.alwaysPlayWhenPga`       | 當 PGA 到達訂定標準時是否應該播放 PGA 音效？   | `true`           |
+| `audio.alwaysPlayWhenUpdate`    | 接收 EEW 更新報時是否應該播放更新音效？        | `true`           |
 
 ### behavior
 
-This section explains configs under `behavior`
-| Key                           | Description                                                  | Default |
-| ----------------------------- | ------------------------------------------------------------ | ------- |
-| `behavior.focusWindowWhenEew` | Show and focus the window when EEW is issued                 | `true`  |
-| `behavior.flashWindowWhenEew` | Flashes the window and taskbar when EEW is issued or updated | `true`  |
-| `behavior.alwaysOnTopWhenEew` | Make the window always on top when EEW is issued             | `false` |
-| `behavior.alwaysOnTop`        | Make the window always on top                                | `false` |
-| `behavior.streamMode`         | Enables Stream Mode which hides interactive UI effects       | `false` |
-| `behavior.openExternal`       | Open URLs in external browsers                               | `false` |
+本節解釋 `behavior` 下的設定
+
+| Key                           | 描述                                        | Default |
+| ----------------------------- | ------------------------------------------- | ------- |
+| `behavior.focusWindowWhenEew` | 接收 EEW 時顯示並聚焦視窗                   | `true`  |
+| `behavior.flashWindowWhenEew` | 接收 EEW 發布或更新報時閃爍視窗和工作列圖標 | `true`  |
+| `behavior.alwaysOnTopWhenEew` | 接收 EEW 時將視窗設成最上層顯示             | `false` |
+| `behavior.alwaysOnTop`        | 將視窗設成最上層顯示                        | `false` |
+| `behavior.streamMode`         | 啟用串流模式，隱藏互動式 UI 和其他特效       | `false` |
+| `behavior.openExternal`       | 在外部瀏覽器中開啟連結                      | `false` |
